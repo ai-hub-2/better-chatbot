@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.21.1](https://github.com/cgoinglove/better-chatbot/compare/v1.21.0...v1.21.1) (2025-08-31)
+
+
+### Bug Fixes
+
+* ensure PKCE works for MCP Server auth ([#256](https://github.com/cgoinglove/better-chatbot/issues/256)) ([09b938f](https://github.com/cgoinglove/better-chatbot/commit/09b938f17ca78993a1c7b84c5a702b95159542b2))
+
 ## [1.21.0](https://github.com/cgoinglove/better-chatbot/compare/v1.20.2...v1.21.0) (2025-08-24)
 
 
